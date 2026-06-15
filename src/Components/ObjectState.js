@@ -1,6 +1,7 @@
 import { useState } from "react";
 
-function ObjectState() {
+function ObjectState() 
+{
   const [student, setStudent] =
     useState({
       name: "Hema",

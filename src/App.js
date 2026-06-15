@@ -12,8 +12,9 @@
 
 // export default App;
 
-// props
+import "./App.css";
 
+// props
 import StringProps from "./Components/StringProps";
 import NumberProps from "./Components/NumberProps";
 import BooleanProps from "./Components/BooleanProps";
@@ -21,36 +22,42 @@ import ArrayProps from "./Components/ArrayProps";
 import ObjectProps from "./Components/ObjectProps";
 
 // state
-
 import StringState from "./Components/StringState";
 import NumberState from "./Components/NumberState";
 import BooleanState from "./Components/BooleanState";
 import ArrayState from "./Components/ArrayState";
 import ObjectState from "./Components/ObjectState";
 
-
-function App() 
-{
+function App() {
   return (
-    <div>
-      <h1>Props Examples</h1>
+    <div className="container">
+      <h1 className="main-title">React Props & useState Examples</h1>
 
-      <StringProps name="Hema" />
-      <NumberProps age={22} />
-      <BooleanProps isPlaced={true} />
-      <ArrayProps subjects={[ "React", "PHP", "JavaScript" ]}/>
-      <ObjectProps student={{ name: "Hema", age: 22, city: "Chennai" }} />
+      <div className="card">
+        <h2>Props Examples</h2>
 
-      <hr />
+        <StringProps name="Hema" />
+        <NumberProps age={22} />
+        <BooleanProps isPlaced={true} />
+        <ArrayProps subjects={["React", "PHP", "JavaScript"]} />
+        <ObjectProps
+          student={{
+            name: "Hema",
+            age: 22,
+            city: "Chennai",
+          }}
+        />
+      </div>
 
-      <h1>useState  Examples</h1>
+      <div className="card">
+        <h2>useState Examples</h2>
 
-      <StringState />
-      <NumberState />
-      <BooleanState />
-      <ArrayState />
-      <ObjectState />
-
+        <StringState />
+        <NumberState />
+        <BooleanState />
+        <ArrayState />
+        <ObjectState />
+      </div>
     </div>
   );
 }

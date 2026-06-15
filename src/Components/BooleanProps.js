@@ -1,3 +1,6 @@
+
+// destructuring props
+
 function BooleanProps({ isPlaced }) 
 {
   return (
